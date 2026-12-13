@@ -100,4 +100,4 @@ svg.append('</svg>')
 
 with open('assets/skills.svg', 'w') as f:
     f.write("\n".join(svg) + "\n")
-print(f"skills.svg written — {idx} chips, {W}x{H}")
+print(f"skills.svg written: {idx} chips, {W}x{H}")

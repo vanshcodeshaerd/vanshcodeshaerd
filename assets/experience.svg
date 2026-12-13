@@ -12,8 +12,8 @@
     <rect x="16" y="16" width="968" height="108" rx="18" fill="none" stroke="#17140f" stroke-width="2.3"/>
     <rect x="30" y="34" width="5" height="72" rx="2.5" fill="#ff5a3c"/>
     <text x="56" y="50" font-family="'SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#ff5a3c">LEADERSHIP · CLOUD</text>
-    <text x="956" y="50" text-anchor="end" font-family="'SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#6b655a">SEP 2026 — NOW</text>
-    <text x="56" y="82" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="-0.3" fill="#17140f">AWS Campus Leader  —  Amazon Web Services</text>
+    <text x="956" y="50" text-anchor="end" font-family="'SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#6b655a">SEP 2026 → NOW</text>
+    <text x="56" y="82" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="-0.3" fill="#17140f">AWS Campus Leader · Amazon Web Services</text>
     <text x="56" y="108" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#4a463f">Cloud-computing workshops, hands-on labs &amp; AWS certification drives for Navrachana University.</text>
   </g>
   <g class="c r1">
@@ -21,17 +21,17 @@
     <rect x="16" y="138" width="968" height="108" rx="18" fill="none" stroke="#17140f" stroke-width="2.3"/>
     <rect x="30" y="156" width="5" height="72" rx="2.5" fill="#ff5a3c"/>
     <text x="56" y="172" font-family="'SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#ff5a3c">COMMUNITY · SPEAKING</text>
-    <text x="956" y="172" text-anchor="end" font-family="'SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#6b655a">SEP 2025 — NOW</text>
-    <text x="56" y="204" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="-0.3" fill="#17140f">Community Lead &amp; Technical Speaker  —  NeoFolks</text>
-    <text x="56" y="230" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#4a463f">RAG workshop series, the 'Pull to Commit' program &amp; flagship Hacktoberfest — org, budgets &amp; recruiting.</text>
+    <text x="956" y="172" text-anchor="end" font-family="'SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#6b655a">SEP 2025 → NOW</text>
+    <text x="56" y="204" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="-0.3" fill="#17140f">Community Lead &amp; Technical Speaker · NeoFolks</text>
+    <text x="56" y="230" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#4a463f">RAG workshop series, the 'Pull to Commit' program &amp; flagship Hacktoberfest, plus org, budgets &amp; recruiting.</text>
   </g>
   <g class="c r2">
     <rect x="16" y="260" width="968" height="108" rx="18" fill="#f3eee2"/>
     <rect x="16" y="260" width="968" height="108" rx="18" fill="none" stroke="#17140f" stroke-width="2.3"/>
     <rect x="30" y="278" width="5" height="72" rx="2.5" fill="#ff5a3c"/>
     <text x="56" y="294" font-family="'SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#ff5a3c">ML / CV · INTERNSHIP</text>
-    <text x="956" y="294" text-anchor="end" font-family="'SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#6b655a">JAN — APR 2026</text>
-    <text x="56" y="326" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="-0.3" fill="#17140f">Software Developer Intern  —  Sarvada Software Solutions</text>
+    <text x="956" y="294" text-anchor="end" font-family="'SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#6b655a">JAN → APR 2026</text>
+    <text x="56" y="326" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="-0.3" fill="#17140f">Software Developer Intern · Sarvada Software Solutions</text>
     <text x="56" y="352" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#4a463f">Built ML / computer-vision systems in Python; shipped FastAPI inference APIs from prototype to production.</text>
   </g>
 </svg>

@@ -1,6 +1,6 @@
 <!--
   ╔══════════════════════════════════════════════════════════════╗
-  ║  vanshcodeshaerd — GitHub Profile README                       ║
+  ║  vanshcodeshaerd, GitHub Profile README                       ║
   ║  Palette: ink #17140f · coral #ff5a3c · highlighter #ffd23f    ║
   ║           paper #f3eee2 · muted #6b655a                        ║
   ║  All cards in /assets are hand-built & self-hosted.            ║
@@ -10,7 +10,7 @@
 
 <!-- ░░░ HERO ░░░ -->
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Vansh Shah — Full-Stack & Applied AI Engineer" />
+  <img src="./assets/hero.svg" width="100%" alt="Vansh Shah, Full-Stack & Applied AI Engineer" />
 </p>
 
 <!-- ░░░ Rotating tagline ░░░ -->
@@ -34,12 +34,12 @@
 <!-- ░░░ Intro ░░░ -->
 ## 👋 &nbsp; Hey, I'm Vansh
 
-I'm a **Full-Stack Software Engineer specializing in applied AI** — I turn hard problems into **production-grade** platforms, not demos. I've architected an AI solar-panel detection system on a custom **YOLOv8** pipeline, a clinical-trials intelligence engine running **local LLMs** with zero cloud dependency, and a real-time **AR astronomical observatory** powered by NASA JPL ephemerides.
+I'm a **Full-Stack Software Engineer specializing in applied AI**, I turn hard problems into **production-grade** platforms, not demos. I've architected an AI solar-panel detection system on a custom **YOLOv8** pipeline, a clinical-trials intelligence engine running **local LLMs** with zero cloud dependency, and a real-time **AR astronomical observatory** powered by NASA JPL ephemerides.
 
-Pre-final-year CS at **Navrachana University** (8.3 CGPA) · **AWS Campus Leader** · **NeoFolks** Community Lead · **FlutterFlow** Ambassador. Based in Vadodara, India 🇮🇳 — building, shipping, and leading.
+Pre-final-year CS at **Navrachana University** (8.3 CGPA) · **AWS Campus Leader** · **NeoFolks** Community Lead · **FlutterFlow** Ambassador. Based in Vadodara, India 🇮🇳, building, shipping, and leading.
 
 ```yaml
-role:     Software Engineer — Full-Stack & Applied AI
+role:     Software Engineer, Full-Stack & Applied AI
 focus:    [ AI / ML systems, computer vision, production web platforms ]
 stack:    React · TypeScript · Python · FastAPI · PyTorch · YOLOv8
 leading:  NeoFolks (student tech community) · AWS Campus programs
@@ -66,7 +66,7 @@ status:   open to freelance, collaborations & SDE roles
 <td width="50%"><a href="https://heyvansh-leet.vercel.app"><img src="./assets/projects/sunsight.svg" width="100%" alt="SunSight Intel"/></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://heyvansh-leet.vercel.app"><img src="./assets/projects/sparse.svg" width="100%" alt="SPARSE — Clinical Trial Intelligence"/></a></td>
+<td width="50%"><a href="https://heyvansh-leet.vercel.app"><img src="./assets/projects/sparse.svg" width="100%" alt="SPARSE, Clinical Trial Intelligence"/></a></td>
 <td width="50%"><a href="https://heyvansh-leet.vercel.app"><img src="./assets/projects/healthai.svg" width="100%" alt="HealthAI"/></a></td>
 </tr>
 <tr>
@@ -87,7 +87,7 @@ status:   open to freelance, collaborations & SDE roles
 <br/>
 
 <!-- ░░░ HOW I BUILD / SERVICES ░░░ -->
-## 🧭 &nbsp; How I build — and what I can build for you
+## 🧭 &nbsp; How I build, and what I can build for you
 
 > I build AI that has to work on a **Monday morning**, not just in a demo. Clean architecture, tested (Pytest / Vitest), containerized (Docker), observable (Prometheus).
 
@@ -106,7 +106,7 @@ status:   open to freelance, collaborations & SDE roles
 ## 🎮 &nbsp; Dev Quest
 
 <p align="center">
-  <img src="./assets/game.svg" width="100%" alt="Dev Quest — player card" />
+  <img src="./assets/game.svg" width="100%" alt="Dev Quest, player card" />
 </p>
 
 <p align="center"><sub>↑ the fun version &nbsp;·&nbsp; the real save file ↓</sub></p>
@@ -120,9 +120,9 @@ status:   open to freelance, collaborations & SDE roles
   <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanshcodeshaerd&layout=compact&hide_border=true&langs_count=10&title_color=ff5a3c&text_color=6b655a&bg_color=f3eee2" alt="top langs"/>
 </p>
 
-<!-- Contribution grid — self-hosted on a cream card, always visible on light OR dark -->
+<!-- Contribution grid, self-hosted on a cream card, always visible on light OR dark -->
 <p align="center">
-  <img width="98%" src="./assets/contrib.svg" alt="Contribution grid — The Grind" />
+  <img width="98%" src="./assets/contrib.svg" alt="Contribution grid, The Grind" />
 </p>
 
 <br/>
@@ -140,7 +140,7 @@ status:   open to freelance, collaborations & SDE roles
 
 <!-- ░░░ FOOTER CTA ░░░ -->
 <a href="mailto:vansh20072006@gmail.com">
-  <img src="./assets/footer-cta.svg" width="100%" alt="Let's build something that people use — available for work" />
+  <img src="./assets/footer-cta.svg" width="100%" alt="Let's build something that people use, available for work" />
 </a>
 
 <p align="center"><sub>🤝 <a href="mailto:vansh20072006@gmail.com">vansh20072006@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/vansh-shah-0bbb46309">LinkedIn</a> &nbsp;·&nbsp; <a href="https://heyvansh-leet.vercel.app">Portfolio</a></sub></p>

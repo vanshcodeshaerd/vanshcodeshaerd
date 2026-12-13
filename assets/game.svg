@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img"
-     aria-label="Dev Quest — Vansh's developer game card">
+     aria-label="Dev Quest, Vansh's developer game card">
   <defs>
     <style>
       @keyframes fill  { from{transform:scaleX(0)} to{transform:scaleX(1)} }

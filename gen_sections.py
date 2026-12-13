@@ -20,14 +20,14 @@ def ticks(x,y,w,h):
 
 # ---------------- EXPERIENCE ----------------
 EXP=[
- dict(tag="LEADERSHIP · CLOUD", when="SEP 2026 — NOW",
-      title="AWS Campus Leader  —  Amazon Web Services",
+ dict(tag="LEADERSHIP · CLOUD", when="SEP 2026 → NOW",
+      title="AWS Campus Leader · Amazon Web Services",
       desc="Cloud-computing workshops, hands-on labs & AWS certification drives for Navrachana University."),
- dict(tag="COMMUNITY · SPEAKING", when="SEP 2025 — NOW",
-      title="Community Lead & Technical Speaker  —  NeoFolks",
-      desc="RAG workshop series, the 'Pull to Commit' program & flagship Hacktoberfest — org, budgets & recruiting."),
- dict(tag="ML / CV · INTERNSHIP", when="JAN — APR 2026",
-      title="Software Developer Intern  —  Sarvada Software Solutions",
+ dict(tag="COMMUNITY · SPEAKING", when="SEP 2025 → NOW",
+      title="Community Lead & Technical Speaker · NeoFolks",
+      desc="RAG workshop series, the 'Pull to Commit' program & flagship Hacktoberfest, plus org, budgets & recruiting."),
+ dict(tag="ML / CV · INTERNSHIP", when="JAN → APR 2026",
+      title="Software Developer Intern · Sarvada Software Solutions",
       desc="Built ML / computer-vision systems in Python; shipped FastAPI inference APIs from prototype to production."),
 ]
 W=1000; ch=108; gap=14
@@ -60,7 +60,7 @@ SVC=[
  dict(icon="ai", title="Applied AI & CV",
       desc="YOLOv8 detection pipelines, OpenCV, local LLMs (Ollama / Groq) and document-intelligence systems."),
  dict(icon="stack", title="Full-Stack Platforms",
-      desc="React / TypeScript + FastAPI / Node — multi-role, real-time, production-ready web apps."),
+      desc="React / TypeScript + FastAPI / Node: multi-role, real-time, production-ready web apps."),
  dict(icon="api", title="Backends & APIs",
       desc="FastAPI inference services, Postgres / Supabase, auth, Docker & observability baked in."),
 ]

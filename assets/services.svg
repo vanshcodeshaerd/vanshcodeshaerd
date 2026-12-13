@@ -24,7 +24,7 @@
     <g stroke="#17140f" stroke-width="2.4" fill="none" stroke-linejoin="round"><path d="M499 52 l22 11 l-22 11 l-22 -11 Z" fill="#ff5a3c" fill-opacity="0.18"/><path d="M477 70 l22 11 l22 -11"/><path d="M477 78 l22 11 l22 -11"/></g>
     <text x="499" y="112" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="800" fill="#17140f">Full-Stack Platforms</text>
     <text x="499" y="140" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#4a463f">React / TypeScript + FastAPI /</text>
-    <text x="499" y="161" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#4a463f">Node — multi-role, real-time,</text>
+    <text x="499" y="161" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#4a463f">Node: multi-role, real-time,</text>
     <text x="499" y="182" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#4a463f">production-ready web apps.</text>
   </g>
   <g class="c p2">

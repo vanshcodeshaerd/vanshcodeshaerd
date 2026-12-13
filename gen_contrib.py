@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Self-hosted 'contribution grid' panel on a cream card — always visible on light OR dark GitHub,
+"""Self-hosted 'contribution grid' panel on a cream card, always visible on light OR dark GitHub,
 unlike the transparent third-party snake. Decorative, on-brand, with a chomper eating a row."""
 import random
 random.seed(7)
