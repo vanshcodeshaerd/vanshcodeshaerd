@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" width="1000" height="760" role="img" aria-label="Tech Arsenal">
+  <defs><style>
+    @keyframes rise { from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:translateY(0)} }
+    @keyframes draw { from{transform:scaleX(0)} to{transform:scaleX(1)} }
+    .mark{transform-origin:52px 92px; animation:draw .6s cubic-bezier(.6,0,.2,1) .2s both}
+    .chip{opacity:1; animation:rise .5s ease-out both}
+    .c0{animation-delay:0.30s}
+    .c1{animation-delay:0.34s}
+    .c2{animation-delay:0.39s}
+    .c3{animation-delay:0.43s}
+    .c4{animation-delay:0.48s}
+    .c5{animation-delay:0.52s}
+    .c6{animation-delay:0.57s}
+    .c7{animation-delay:0.61s}
+    .c8{animation-delay:0.66s}
+    .c9{animation-delay:0.70s}
+    .c10{animation-delay:0.75s}
+    .c11{animation-delay:0.79s}
+    .c12{animation-delay:0.84s}
+    .c13{animation-delay:0.89s}
+    .c14{animation-delay:0.93s}
+    .c15{animation-delay:0.97s}
+    .c16{animation-delay:1.02s}
+    .c17{animation-delay:1.06s}
+    .c18{animation-delay:1.11s}
+    .c19{animation-delay:1.16s}
+    .c20{animation-delay:1.20s}
+    .c21{animation-delay:1.24s}
+    .c22{animation-delay:1.29s}
+    .c23{animation-delay:1.33s}
+    .c24{animation-delay:1.38s}
+    .c25{animation-delay:1.43s}
+    .c26{animation-delay:1.47s}
+    .c27{animation-delay:1.51s}
+    .c28{animation-delay:1.56s}
+    .c29{animation-delay:1.60s}
+    .c30{animation-delay:1.65s}
+    .c31{animation-delay:1.70s}
+    .c32{animation-delay:1.74s}
+    .c33{animation-delay:1.78s}
+    .c34{animation-delay:1.83s}
+    .c35{animation-delay:1.88s}
+    .c36{animation-delay:1.92s}
+    .c37{animation-delay:1.97s}
+    .c38{animation-delay:2.01s}
+    .c39{animation-delay:2.05s}
+    .c40{animation-delay:2.10s}
+    .c41{animation-delay:2.15s}
+    .c42{animation-delay:2.19s}
+    .c43{animation-delay:2.23s}
+    .c44{animation-delay:2.28s}
+    .c45{animation-delay:2.32s}
+    .c46{animation-delay:2.37s}
+    .c47{animation-delay:2.41s}
+    .c48{animation-delay:2.46s}
+    .c49{animation-delay:2.50s}
+    .c50{animation-delay:2.55s}
+    .c51{animation-delay:2.59s}
+    .c52{animation-delay:2.64s}
+    .c53{animation-delay:2.68s}
+    .c54{animation-delay:2.73s}
+    .c55{animation-delay:2.77s}
+    .c56{animation-delay:2.82s}
+    @media (prefers-reduced-motion: reduce){ .chip,.mark{animation:none!important; opacity:1!important; transform:none!important} }
+  </style></defs>
+  <rect x="16" y="16" width="968" height="728" rx="22" fill="#f3eee2"/>
+  <rect x="16" y="16" width="968" height="728" rx="22" fill="none" stroke="#17140f" stroke-width="2.5"/>
+  <g stroke="#17140f" stroke-width="2" stroke-linecap="round">
+    <path d="M40 34 h16 M40 34 v16"/><path d="M968 34 h-16 M968 34 v16"/>
+    <path d="M40 726 h16 M40 726 v-16"/><path d="M968 726 h-16 M968 726 v-16"/>
+  </g>
+  <g transform="rotate(-1.4 52 88)"><rect class="mark" x="48" y="70" width="232" height="30" rx="5" fill="#ffd23f" fill-opacity="0.9"/></g>
+  <text x="52" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="0.5" fill="#17140f">TECH ARSENAL</text>
+  <text x="948" y="92" text-anchor="end" font-family="'SFMono-Regular',Consolas,monospace" font-size="13" fill="#6b655a">// what I build with</text>
+  <text x="52" y="132" font-family="'SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#ff5a3c">LANGUAGES</text>
+  <g class="chip c0">
+    <rect x="52" y="144" width="73" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="88" y="164" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Python</text>
+  </g>
+  <g class="chip c1">
+    <rect x="134" y="144" width="103" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="186" y="164" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">TypeScript</text>
+  </g>
+  <g class="chip c2">
+    <rect x="246" y="144" width="103" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="298" y="164" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">JavaScript</text>
+  </g>
+  <g class="chip c3">
+    <rect x="358" y="144" width="51" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="384" y="164" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">SQL</text>
+  </g>
+  <g class="chip c4">
+    <rect x="418" y="144" width="59" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="448" y="164" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Java</text>
+  </g>
+  <g class="chip c5">
+    <rect x="486" y="144" width="51" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="512" y="164" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">C++</text>
+  </g>
+  <g class="chip c6">
+    <rect x="546" y="144" width="37" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="564" y="164" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">C</text>
+  </g>
+  <g class="chip c7">
+    <rect x="592" y="144" width="59" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="622" y="164" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Dart</text>
+  </g>
+  <g class="chip c8">
+    <rect x="660" y="144" width="117" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="718" y="164" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">HTML5 / CSS3</text>
+  </g>
+  <text x="52" y="208" font-family="'SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#ff5a3c">FRONTEND</text>
+  <g class="chip c9">
+    <rect x="52" y="220" width="124" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="114" y="240" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">React 18 / 19</text>
+  </g>
+  <g class="chip c10">
+    <rect x="185" y="220" width="81" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="226" y="240" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Next.js</text>
+  </g>
+  <g class="chip c11">
+    <rect x="275" y="220" width="132" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="341" y="240" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">TanStack Start</text>
+  </g>
+  <g class="chip c12">
+    <rect x="416" y="220" width="59" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="446" y="240" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Vite</text>
+  </g>
+  <g class="chip c13">
+    <rect x="484" y="220" width="117" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="542" y="240" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Tailwind CSS</text>
+  </g>
+  <g class="chip c14">
+    <rect x="610" y="220" width="95" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="658" y="240" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">shadcn/ui</text>
+  </g>
+  <g class="chip c15">
+    <rect x="714" y="220" width="88" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="758" y="240" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Three.js</text>
+  </g>
+  <g class="chip c16">
+    <rect x="811" y="220" width="66" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="844" y="240" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">WebGL</text>
+  </g>
+  <g class="chip c17">
+    <rect x="52" y="262" width="124" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="114" y="282" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Framer Motion</text>
+  </g>
+  <g class="chip c18">
+    <rect x="185" y="262" width="88" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="229" y="282" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Recharts</text>
+  </g>
+  <text x="52" y="326" font-family="'SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#ff5a3c">BACKEND &amp; APIs</text>
+  <g class="chip c19">
+    <rect x="52" y="338" width="81" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="92" y="358" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">FastAPI</text>
+  </g>
+  <g class="chip c20">
+    <rect x="142" y="338" width="66" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="175" y="358" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Flask</text>
+  </g>
+  <g class="chip c21">
+    <rect x="217" y="338" width="81" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="258" y="358" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Node.js</text>
+  </g>
+  <g class="chip c22">
+    <rect x="307" y="338" width="132" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="373" y="358" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">SQLAlchemy 2.0</text>
+  </g>
+  <g class="chip c23">
+    <rect x="448" y="338" width="73" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="484" y="358" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Celery</text>
+  </g>
+  <g class="chip c24">
+    <rect x="530" y="338" width="88" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="574" y="358" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Pydantic</text>
+  </g>
+  <g class="chip c25">
+    <rect x="627" y="338" width="95" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="674" y="358" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">REST APIs</text>
+  </g>
+  <g class="chip c26">
+    <rect x="731" y="338" width="73" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="768" y="358" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">WebRTC</text>
+  </g>
+  <g class="chip c27">
+    <rect x="813" y="338" width="124" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="875" y="358" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Google OAuth2</text>
+  </g>
+  <text x="52" y="402" font-family="'SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#ff5a3c">AI · ML · CV</text>
+  <g class="chip c28">
+    <rect x="52" y="414" width="73" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="88" y="434" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">YOLOv8</text>
+  </g>
+  <g class="chip c29">
+    <rect x="134" y="414" width="73" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="170" y="434" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">OpenCV</text>
+  </g>
+  <g class="chip c30">
+    <rect x="216" y="414" width="81" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="256" y="434" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">PyTorch</text>
+  </g>
+  <g class="chip c31">
+    <rect x="306" y="414" width="117" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="364" y="434" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Scikit-Learn</text>
+  </g>
+  <g class="chip c32">
+    <rect x="432" y="414" width="73" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="468" y="434" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Pandas</text>
+  </g>
+  <g class="chip c33">
+    <rect x="514" y="414" width="66" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="547" y="434" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">NumPy</text>
+  </g>
+  <g class="chip c34">
+    <rect x="589" y="414" width="168" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="673" y="434" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Ollama (local LLMs)</text>
+  </g>
+  <g class="chip c35">
+    <rect x="766" y="414" width="132" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="832" y="434" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Groq (Llama-3)</text>
+  </g>
+  <g class="chip c36">
+    <rect x="52" y="456" width="88" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="96" y="476" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Roboflow</text>
+  </g>
+  <text x="52" y="520" font-family="'SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#ff5a3c">DATA · CLOUD · DEVOPS</text>
+  <g class="chip c37">
+    <rect x="52" y="532" width="103" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="104" y="552" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">PostgreSQL</text>
+  </g>
+  <g class="chip c38">
+    <rect x="164" y="532" width="88" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="208" y="552" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Supabase</text>
+  </g>
+  <g class="chip c39">
+    <rect x="261" y="532" width="66" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="294" y="552" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Redis</text>
+  </g>
+  <g class="chip c40">
+    <rect x="336" y="532" width="88" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="380" y="552" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Firebase</text>
+  </g>
+  <g class="chip c41">
+    <rect x="433" y="532" width="81" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="474" y="552" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">MongoDB</text>
+  </g>
+  <g class="chip c42">
+    <rect x="523" y="532" width="73" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="560" y="552" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">SQLite</text>
+  </g>
+  <g class="chip c43">
+    <rect x="605" y="532" width="81" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="646" y="552" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Drizzle</text>
+  </g>
+  <g class="chip c44">
+    <rect x="695" y="532" width="51" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="720" y="552" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">AWS</text>
+  </g>
+  <g class="chip c45">
+    <rect x="755" y="532" width="51" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="780" y="552" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">GCP</text>
+  </g>
+  <g class="chip c46">
+    <rect x="815" y="532" width="73" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="852" y="552" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Docker</text>
+  </g>
+  <g class="chip c47">
+    <rect x="52" y="574" width="73" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="88" y="594" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Vercel</text>
+  </g>
+  <g class="chip c48">
+    <rect x="134" y="574" width="103" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="186" y="594" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Prometheus</text>
+  </g>
+  <text x="52" y="638" font-family="'SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#ff5a3c">TOOLS &amp; PRACTICE</text>
+  <g class="chip c49">
+    <rect x="52" y="650" width="117" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="110" y="670" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Git &amp; GitHub</text>
+  </g>
+  <g class="chip c50">
+    <rect x="178" y="650" width="73" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="214" y="670" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Pytest</text>
+  </g>
+  <g class="chip c51">
+    <rect x="260" y="650" width="73" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="296" y="670" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Vitest</text>
+  </g>
+  <g class="chip c52">
+    <rect x="342" y="650" width="110" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="397" y="670" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">FlutterFlow</text>
+  </g>
+  <g class="chip c53">
+    <rect x="461" y="650" width="139" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="530" y="670" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Google Maps API</text>
+  </g>
+  <g class="chip c54">
+    <rect x="609" y="650" width="81" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="650" y="670" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">PyMuPDF</text>
+  </g>
+  <g class="chip c55">
+    <rect x="699" y="650" width="168" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="783" y="670" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">Skyfield (NASA JPL)</text>
+  </g>
+  <g class="chip c56">
+    <rect x="52" y="692" width="95" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="1.8"/>
+    <text x="100" y="712" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#17140f">ReportLab</text>
+  </g>
+</svg>

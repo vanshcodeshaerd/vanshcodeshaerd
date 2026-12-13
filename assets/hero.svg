@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      viewBox="0 0 1000 300" width="1000" height="300" role="img"
-     aria-label="Vansh — Developer and Builder">
+     aria-label="Vansh Shah — Full-Stack and Applied AI Engineer">
   <!-- =========================================================
-       HERO v2.1  •  warm editorial / Gen-Z  •  flat, no neon
+       HERO v3  •  warm editorial / Gen-Z  •  flat, no neon
        EDIT POINTS marked  <!# EDIT #>
        ========================================================= -->
   <defs>
     <!-- <!# EDIT #> display name -->
-    <text id="nameText" x="60" y="130"
+    <text id="nameText" x="60" y="128"
           font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
-          font-size="80" font-weight="800" letter-spacing="-3" fill="#17140f">Vansh</text>
-    <clipPath id="typeClip"><rect class="reveal" x="62" y="154" width="560" height="32"/></clipPath>
+          font-size="72" font-weight="800" letter-spacing="-3" fill="#17140f">Vansh Shah</text>
+    <clipPath id="typeClip"><rect class="reveal" x="62" y="154" width="620" height="32"/></clipPath>
 
     <style>
       @keyframes swipe { from{transform:scaleX(0)} to{transform:scaleX(1)} }
@@ -20,8 +20,8 @@
       @keyframes rise  { from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }
       @keyframes dot   { 0%,100%{transform:scale(1)} 50%{transform:scale(1.35)} }
 
-      .mark   {transform:scaleX(1); transform-origin:56px 104px; animation:swipe .7s cubic-bezier(.6,0,.2,1) .25s both}
-      .reveal {transform:scaleX(1); transform-origin:62px 0;    animation:type 1.4s steps(22) .9s both}
+      .mark   {transform:scaleX(1); transform-origin:56px 102px; animation:swipe .7s cubic-bezier(.6,0,.2,1) .25s both}
+      .reveal {transform:scaleX(1); transform-origin:62px 0;    animation:type 1.5s steps(23) .9s both}
       .cursor {animation:blink 1s step-end infinite}
       .star   {transform-box:fill-box; transform-origin:center; animation:spin 18s linear infinite}
       .fade   {opacity:1; animation:rise .8s ease-out 1.4s both}
@@ -39,19 +39,18 @@
   <!-- paper card -->
   <rect x="16" y="16" width="968" height="268" rx="22" fill="#f3eee2"/>
   <rect x="16" y="16" width="968" height="268" rx="22" fill="none" stroke="#17140f" stroke-width="2.5"/>
-  <!-- corner ticks -->
   <g stroke="#17140f" stroke-width="2" stroke-linecap="round">
     <path d="M40 34 h16 M40 34 v16"/><path d="M960 34 h-16 M960 34 v16"/>
     <path d="M40 266 h16 M40 266 v-16"/><path d="M960 266 h-16 M960 266 v-16"/>
   </g>
 
   <!-- highlighter swipe behind name -->
-  <g transform="rotate(-1.6 60 104)">
-    <rect class="mark" x="56" y="80" width="300" height="54" rx="6" fill="#ffd23f" fill-opacity="0.92"/>
+  <g transform="rotate(-1.6 60 102)">
+    <rect class="mark" x="56" y="80" width="432" height="52" rx="6" fill="#ffd23f" fill-opacity="0.92"/>
   </g>
   <use xlink:href="#nameText"/>
 
-  <!-- stickers (right) -->
+  <!-- stickers -->
   <g transform="translate(906,82)">
     <path class="star" d="M0,-22 L5,-5 L22,0 L5,5 L0,22 L-5,5 L-22,0 L-5,-5 Z" fill="#ff5a3c"/>
   </g>
@@ -59,36 +58,36 @@
   <circle class="pulse" cx="906" cy="176" r="5" fill="#ff5a3c"/>
 
   <!-- typed role line + cursor -->
-  <!-- <!# EDIT #> role line (~22 chars) -->
+  <!-- <!# EDIT #> role line -->
   <g clip-path="url(#typeClip)">
     <text x="62" y="179"
           font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace"
-          font-size="22" font-weight="600" fill="#2b2720">Developer &amp; Builder</text>
+          font-size="22" font-weight="600" fill="#2b2720">Full-Stack · Applied AI Engineer</text>
   </g>
-  <rect class="cursor" x="342" y="159" width="11" height="23" fill="#ff5a3c"/>
-  <path class="fade" d="M64 192 q125 8 242 0" fill="none" stroke="#ff5a3c" stroke-width="2.5" stroke-linecap="round"/>
+  <rect class="cursor" x="486" y="159" width="11" height="23" fill="#ff5a3c"/>
+  <path class="fade" d="M64 192 q175 8 340 0" fill="none" stroke="#ff5a3c" stroke-width="2.5" stroke-linecap="round"/>
 
   <!-- tagline -->
   <!-- <!# EDIT #> tagline -->
   <text class="fade" x="64" y="220"
         font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
-        font-size="14.5" fill="#6b655a">Building with NeoFolks · shipping ideas · always learning</text>
+        font-size="14.5" fill="#6b655a">Production AI &amp; full-stack platforms · NeoFolks Lead · AWS Campus Leader</text>
 
-  <!-- chip row (left-aligned, evenly spaced) -->
+  <!-- chip row -->
   <!-- <!# EDIT #> chip labels -->
   <g class="fade2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="700">
     <g>
-      <rect x="64" y="238" width="150" height="30" rx="15" fill="#17140f"/>
+      <rect x="64" y="238" width="146" height="30" rx="15" fill="#17140f"/>
       <circle cx="86" cy="253" r="4.5" fill="#39d98a"/>
-      <text x="100" y="257" fill="#f3eee2">OPEN TO BUILD</text>
+      <text x="100" y="257" fill="#f3eee2">OPEN TO WORK</text>
     </g>
     <g>
-      <rect x="226" y="238" width="118" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="2"/>
-      <text x="285" y="257" text-anchor="middle" fill="#17140f">COMMUNITY</text>
+      <rect x="222" y="238" width="156" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="2"/>
+      <text x="300" y="257" text-anchor="middle" fill="#17140f">AI · ML ENGINEER</text>
     </g>
     <g>
-      <rect x="356" y="238" width="122" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="2"/>
-      <text x="417" y="257" text-anchor="middle" fill="#17140f">LEARN · SHIP</text>
+      <rect x="390" y="238" width="118" height="30" rx="15" fill="none" stroke="#17140f" stroke-width="2"/>
+      <text x="449" y="257" text-anchor="middle" fill="#17140f">FULL-STACK</text>
     </g>
   </g>
 </svg>

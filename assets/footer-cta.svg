@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200" role="img"
+     aria-label="Let's build something great — available for work">
+  <defs>
+    <style>
+      @keyframes pulse { 0%,100%{transform:scale(1);opacity:1} 50%{transform:scale(1.5);opacity:.6} }
+      @keyframes nudge { 0%,100%{transform:translateX(0)} 50%{transform:translateX(6px)} }
+      @keyframes draw  { from{transform:scaleX(0)} to{transform:scaleX(1)} }
+      @keyframes rise  { from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }
+      .dot  {transform-box:fill-box; transform-origin:center; animation:pulse 2s ease-in-out infinite}
+      .arrow{animation:nudge 1.4s ease-in-out infinite}
+      .mark {transform-origin:152px 145px; animation:draw .6s cubic-bezier(.6,0,.2,1) .3s both}
+      .btn  {opacity:1; animation:rise .6s ease-out .5s both}
+      @media (prefers-reduced-motion: reduce){
+        .dot,.arrow,.mark,.btn{animation:none!important;opacity:1!important;transform:none!important}
+      }
+    </style>
+  </defs>
+
+  <!-- ink card -->
+  <rect x="16" y="16" width="968" height="168" rx="22" fill="#17140f"/>
+  <!-- corner ticks (paper) -->
+  <g stroke="#f3eee2" stroke-width="2" stroke-linecap="round" opacity="0.8">
+    <path d="M40 34 h16 M40 34 v16"/><path d="M960 34 h-16 M960 34 v16"/>
+    <path d="M40 166 h16 M40 166 v-16"/><path d="M960 166 h-16 M960 166 v-16"/>
+  </g>
+
+  <!-- availability chip -->
+  <g>
+    <circle class="dot" cx="58" cy="56" r="5" fill="#39d98a"/>
+    <text x="72" y="61" font-family="'SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#39d98a">AVAILABLE FOR WORK</text>
+  </g>
+
+  <!-- headline -->
+  <text x="54" y="112" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#f3eee2">Let's build something</text>
+  <!-- line 2: "that " (paper) + highlighted "people use." -->
+  <g transform="rotate(-1.4 152 145)"><rect class="mark" x="148" y="134" width="262" height="30" rx="5" fill="#ff5a3c"/></g>
+  <text x="54" y="156" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#f3eee2">that</text>
+  <text x="152" y="156" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#17140f">people use.</text>
+
+  <!-- CTA button -->
+  <g class="btn">
+    <rect x="690" y="74" width="258" height="54" rx="27" fill="#ff5a3c"/>
+    <text x="726" y="108" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="800" fill="#17140f">Start a project</text>
+    <g class="arrow"><path d="M892 101 h22 M906 93 l10 8 l-10 8" fill="none" stroke="#17140f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+</svg>
