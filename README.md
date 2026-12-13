@@ -120,13 +120,9 @@ status:   open to freelance, collaborations & SDE roles
   <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanshcodeshaerd&layout=compact&hide_border=true&langs_count=10&title_color=ff5a3c&text_color=6b655a&bg_color=f3eee2" alt="top langs"/>
 </p>
 
-<!-- Snake — adapts to light/dark -->
+<!-- Contribution grid — self-hosted on a cream card, always visible on light OR dark -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vanshcodeshaerd/vanshcodeshaerd/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vanshcodeshaerd/vanshcodeshaerd/output/snake-light.svg" />
-    <img width="98%" alt="contribution snake" src="https://raw.githubusercontent.com/vanshcodeshaerd/vanshcodeshaerd/output/snake-light.svg" />
-  </picture>
+  <img width="98%" src="./assets/contrib.svg" alt="Contribution grid — The Grind" />
 </p>
 
 <br/>
