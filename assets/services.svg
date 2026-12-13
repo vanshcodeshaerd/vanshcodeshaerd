@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" width="1000" height="232" role="img" aria-label="What I can build for you">
+  <defs><style>
+    @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    .c{opacity:1;animation:rise .55s ease-out both}
+    .p0{animation-delay:0.15s}
+    .p1{animation-delay:0.30s}
+    .p2{animation-delay:0.45s}
+    @media (prefers-reduced-motion:reduce){.c{animation:none!important;opacity:1!important;transform:none!important}}
+  </style></defs>
+  <g class="c p0">
+    <rect x="16" y="16" width="310" height="200" rx="18" fill="#f3eee2"/>
+    <rect x="16" y="16" width="310" height="200" rx="18" fill="none" stroke="#17140f" stroke-width="2.3"/>
+    <g stroke="#17140f" stroke-width="2" stroke-linecap="round"><path d="M34 30 h12 M34 30 v12"/><path d="M308 30 h-12 M308 30 v12"/><path d="M34 202 h12 M34 202 v-12"/><path d="M308 202 h-12 M308 202 v-12"/></g>
+    <g stroke="#17140f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="151" y="54" width="40" height="34" rx="9"/><line x1="171" y1="54" x2="171" y2="44"/><circle cx="171" cy="42" r="3" fill="#ff5a3c" stroke="none"/><circle cx="162" cy="69" r="3.2" fill="#ff5a3c" stroke="none"/><circle cx="180" cy="69" r="3.2" fill="#ff5a3c" stroke="none"/><line x1="163" y1="79" x2="179" y2="79"/></g>
+    <text x="171" y="112" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="800" fill="#17140f">Applied AI &amp; CV</text>
+    <text x="171" y="140" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#4a463f">YOLOv8 detection pipelines,</text>
+    <text x="171" y="161" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#4a463f">OpenCV, local LLMs (Ollama / Groq)</text>
+    <text x="171" y="182" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#4a463f">and document-intelligence systems.</text>
+  </g>
+  <g class="c p1">
+    <rect x="344" y="16" width="310" height="200" rx="18" fill="#f3eee2"/>
+    <rect x="344" y="16" width="310" height="200" rx="18" fill="none" stroke="#17140f" stroke-width="2.3"/>
+    <g stroke="#17140f" stroke-width="2" stroke-linecap="round"><path d="M362 30 h12 M362 30 v12"/><path d="M636 30 h-12 M636 30 v12"/><path d="M362 202 h12 M362 202 v-12"/><path d="M636 202 h-12 M636 202 v-12"/></g>
+    <g stroke="#17140f" stroke-width="2.4" fill="none" stroke-linejoin="round"><path d="M499 52 l22 11 l-22 11 l-22 -11 Z" fill="#ff5a3c" fill-opacity="0.18"/><path d="M477 70 l22 11 l22 -11"/><path d="M477 78 l22 11 l22 -11"/></g>
+    <text x="499" y="112" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="800" fill="#17140f">Full-Stack Platforms</text>
+    <text x="499" y="140" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#4a463f">React / TypeScript + FastAPI /</text>
+    <text x="499" y="161" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#4a463f">Node — multi-role, real-time,</text>
+    <text x="499" y="182" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#4a463f">production-ready web apps.</text>
+  </g>
+  <g class="c p2">
+    <rect x="672" y="16" width="310" height="200" rx="18" fill="#f3eee2"/>
+    <rect x="672" y="16" width="310" height="200" rx="18" fill="none" stroke="#17140f" stroke-width="2.3"/>
+    <g stroke="#17140f" stroke-width="2" stroke-linecap="round"><path d="M690 30 h12 M690 30 v12"/><path d="M964 30 h-12 M964 30 v12"/><path d="M690 202 h12 M690 202 v-12"/><path d="M964 202 h-12 M964 202 v-12"/></g>
+    <g stroke="#17140f" stroke-width="2.4" fill="none" stroke-linecap="round"><rect x="805" y="52" width="44" height="14" rx="4"/><rect x="805" y="72" width="44" height="14" rx="4"/><circle cx="814" cy="59" r="2.4" fill="#ff5a3c" stroke="none"/><circle cx="814" cy="79" r="2.4" fill="#ff5a3c" stroke="none"/></g>
+    <text x="827" y="112" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="800" fill="#17140f">Backends &amp; APIs</text>
+    <text x="827" y="140" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#4a463f">FastAPI inference services,</text>
+    <text x="827" y="161" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#4a463f">Postgres / Supabase, auth, Docker</text>
+    <text x="827" y="182" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#4a463f">&amp; observability baked in.</text>
+  </g>
+</svg>

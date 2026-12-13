@@ -3,11 +3,12 @@
   ║  vanshcodeshaerd — GitHub Profile README                       ║
   ║  Palette: ink #17140f · coral #ff5a3c · highlighter #ffd23f    ║
   ║           paper #f3eee2 · muted #6b655a                        ║
-  ║  Custom SVGs live in /assets (hand-built, self-hosted).        ║
+  ║  All cards in /assets are hand-built & self-hosted.            ║
+  ║  Regenerate: gen_skills.py · gen_projects.py · gen_sections.py ║
   ╚══════════════════════════════════════════════════════════════╝
 -->
 
-<!-- ░░░ HERO (hand-built, flat, self-hosted) ░░░ -->
+<!-- ░░░ HERO ░░░ -->
 <p align="center">
   <img src="./assets/hero.svg" width="100%" alt="Vansh Shah — Full-Stack & Applied AI Engineer" />
 </p>
@@ -19,7 +20,7 @@
   </a>
 </p>
 
-<!-- ░░░ Connect (all real) ░░░ -->
+<!-- ░░░ Connect ░░░ -->
 <p align="center">
   <a href="https://heyvansh-leet.vercel.app"><img src="https://img.shields.io/badge/Portfolio-17140f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/vansh-shah-0bbb46309"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -30,7 +31,7 @@
 
 <br/>
 
-<!-- ░░░ Executive intro ░░░ -->
+<!-- ░░░ Intro ░░░ -->
 ## 👋 &nbsp; Hey, I'm Vansh
 
 I'm a **Full-Stack Software Engineer specializing in applied AI** — I turn hard problems into **production-grade** platforms, not demos. I've architected an AI solar-panel detection system on a custom **YOLOv8** pipeline, a clinical-trials intelligence engine running **local LLMs** with zero cloud dependency, and a real-time **AR astronomical observatory** powered by NASA JPL ephemerides.
@@ -47,127 +48,52 @@ status:   open to freelance, collaborations & SDE roles
 
 <br/>
 
-<!-- ░░░ TECH ARSENAL (hand-built, self-hosted) ░░░ -->
+<!-- ░░░ TECH ARSENAL ░░░ -->
 ## 🧰 &nbsp; Tech Arsenal
 
 <p align="center">
-  <img src="./assets/skills.svg" width="100%" alt="Tech Arsenal — Vansh Shah's skills" />
+  <img src="./assets/skills.svg" width="100%" alt="Tech Arsenal" />
 </p>
 
 <br/>
 
-<!-- ░░░ FLAGSHIP PROJECTS (real, from resume) ░░░ -->
+<!-- ░░░ FLAGSHIP PROJECTS (card SVGs) ░░░ -->
 ## 🚀 &nbsp; Flagship Projects
 
-<table>
+<table border="0" cellspacing="12">
 <tr>
-<td width="50%" valign="top">
-
-### 🛰️ [SkyMap AR](https://heyvansh-leet.vercel.app)
-Real-time **3D & AR astronomical observatory**. Topocentric star positions from **NASA JPL DE421** ephemerides; browser-native AR fusing WebRTC camera + device-orientation sensors. Hardened against path traversal, decompression bombs & DoS.
-
-`React 18` `Three.js` `WebGL` `FastAPI` `Skyfield` `OpenCV`
-
-[**→ Code**](https://github.com/vanshcodeshaerd/SKY_MAP_AR)
-
-</td>
-<td width="50%" valign="top">
-
-### ☀️ [SunSight Intel](https://heyvansh-leet.vercel.app)
-Full-stack **geospatial SaaS** that auto-detects rooftop solar panels from satellite imagery using a custom **YOLOv8** pipeline. Async multi-tenant backend, Dockerized, Prometheus-observed, Google Maps + OAuth.
-
-`YOLOv8` `FastAPI` `React` `PostgreSQL` `Celery` `Redis` `Docker`
-
-[**→ Portfolio**](https://heyvansh-leet.vercel.app)
-
-</td>
+<td width="50%"><a href="https://github.com/vanshcodeshaerd/SKY_MAP_AR"><img src="./assets/projects/skymap.svg" width="100%" alt="SkyMap AR"/></a></td>
+<td width="50%"><a href="https://heyvansh-leet.vercel.app"><img src="./assets/projects/sunsight.svg" width="100%" alt="SunSight Intel"/></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🧬 [SPARSE — Clinical Trial Intelligence](https://heyvansh-leet.vercel.app)
-Protocol-agnostic pipeline that ingests multi-page trial PDFs and generates plain-language investigator reports — running a **local Ollama LLM** with **zero cloud API** calls. Page-level citation verification purges hallucinated content.
-
-`Python` `FastAPI` `Ollama (Llama-3.1)` `PyMuPDF`
-
-[**→ Portfolio**](https://heyvansh-leet.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏥 [HealthAI](https://heyvansh-leet.vercel.app)
-Multi-stakeholder **healthcare platform** — portals for patients, doctors, hospitals, pharmacies & labs. AI symptom triage, SOAP-note generation, prescription-safety checks, and a browser voice agent in **English, Hindi & Gujarati**.
-
-`React 19` `TanStack` `PostgreSQL` `AI Gateway` `Recharts`
-
-[**→ Portfolio**](https://heyvansh-leet.vercel.app)
-
-</td>
+<td width="50%"><a href="https://heyvansh-leet.vercel.app"><img src="./assets/projects/sparse.svg" width="100%" alt="SPARSE — Clinical Trial Intelligence"/></a></td>
+<td width="50%"><a href="https://heyvansh-leet.vercel.app"><img src="./assets/projects/healthai.svg" width="100%" alt="HealthAI"/></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🛵 [Campus Quick-Commerce](https://heyvansh-leet.vercel.app)
-Mobile-first, multi-role ordering platform for Navrachana University — **Customer, Runner, Vendor & Admin** surfaces, real-time tracking, COD, and an SOS channel. Business rules centralized in Postgres with RLS + versioned migrations.
-
-`React 19` `TanStack` `Supabase` `Drizzle` `Vitest`
-
-[**→ Portfolio**](https://heyvansh-leet.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### ✋ [Hand Gesture CV](https://github.com/vanshcodeshaerd/Hand_Gesture_CV)
-Real-time **hand-gesture recognition** with computer vision — live camera inference mapping gestures to controls.
-
-`Python` `OpenCV` `NumPy`
-
-[**→ Code**](https://github.com/vanshcodeshaerd/Hand_Gesture_CV)
-
-</td>
+<td width="50%"><a href="https://heyvansh-leet.vercel.app"><img src="./assets/projects/campusqc.svg" width="100%" alt="Campus Quick-Commerce"/></a></td>
+<td width="50%"><a href="https://github.com/vanshcodeshaerd/Hand_Gesture_CV"><img src="./assets/projects/handcv.svg" width="100%" alt="Hand Gesture CV"/></a></td>
 </tr>
 </table>
 
 <br/>
 
-<!-- ░░░ EXPERIENCE & LEADERSHIP ░░░ -->
+<!-- ░░░ EXPERIENCE (card SVG) ░░░ -->
 ## 💼 &nbsp; Experience & Leadership
 
-| | Role | Where | When |
-|---|------|-------|------|
-| ☁️ | **AWS Campus Leader** — cloud workshops, labs & certification drives | Amazon Web Services | Sep 2026 – now |
-| 🫂 | **Community Lead & Technical Speaker** — RAG workshop series, *Pull to Commit*, Hacktoberfest | NeoFolks | Sep 2025 – now |
-| 🧠 | **Software Developer Intern** — ML/CV systems in Python, FastAPI inference APIs | Sarvada Software Solutions | Jan – Apr 2026 |
+<p align="center">
+  <img src="./assets/experience.svg" width="100%" alt="Experience & Leadership" />
+</p>
 
 <br/>
 
-<!-- ░░░ HOW I BUILD / SERVICES (the orders angle) ░░░ -->
+<!-- ░░░ HOW I BUILD / SERVICES ░░░ -->
 ## 🧭 &nbsp; How I build — and what I can build for you
 
-> I build AI that has to work on a **Monday morning**, not just in a demo. Clean architecture, tested (Pytest/Vitest), containerized (Docker), observable (Prometheus).
+> I build AI that has to work on a **Monday morning**, not just in a demo. Clean architecture, tested (Pytest / Vitest), containerized (Docker), observable (Prometheus).
 
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-
-**🤖 Applied AI & CV**
-YOLOv8 pipelines, OpenCV, local LLMs (Ollama / Groq), document intelligence
-
-</td>
-<td width="33%" valign="top" align="center">
-
-**🌐 Full-Stack Platforms**
-React / TypeScript + FastAPI / Node — multi-role, real-time, production-ready
-
-</td>
-<td width="33%" valign="top" align="center">
-
-**⚙️ Backends & APIs**
-FastAPI inference services, Postgres/Supabase, auth, Docker, observability
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="./assets/services.svg" width="100%" alt="What I can build for you" />
+</p>
 
 <p align="center">
   <a href="mailto:vansh20072006@gmail.com"><img src="https://img.shields.io/badge/%E2%86%92%20Start%20a%20project-ff5a3c?style=for-the-badge&logoColor=white" alt="Start a project"/></a>
@@ -176,8 +102,14 @@ FastAPI inference services, Postgres/Supabase, auth, Docker, observability
 
 <br/>
 
-<!-- ░░░ GITHUB STATS (themed) ░░░ -->
-## 📊 &nbsp; GitHub, in numbers
+<!-- ░░░ DEV QUEST (gamified) + real stats ░░░ -->
+## 🎮 &nbsp; Dev Quest
+
+<p align="center">
+  <img src="./assets/game.svg" width="100%" alt="Dev Quest — player card" />
+</p>
+
+<p align="center"><sub>↑ the fun version &nbsp;·&nbsp; the real save file ↓</sub></p>
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vanshcodeshaerd&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&rank_icon=github&title_color=ff5a3c&icon_color=17140f&text_color=6b655a&bg_color=f3eee2" alt="stats"/>
@@ -188,7 +120,7 @@ FastAPI inference services, Postgres/Supabase, auth, Docker, observability
   <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanshcodeshaerd&layout=compact&hide_border=true&langs_count=10&title_color=ff5a3c&text_color=6b655a&bg_color=f3eee2" alt="top langs"/>
 </p>
 
-<!-- ░░░ Snake — adapts to light/dark, self-hosted ░░░ -->
+<!-- Snake — adapts to light/dark -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vanshcodeshaerd/vanshcodeshaerd/output/snake-dark.svg" />
@@ -199,7 +131,7 @@ FastAPI inference services, Postgres/Supabase, auth, Docker, observability
 
 <br/>
 
-<!-- ░░░ CERTIFICATIONS & HONORS ░░░ -->
+<!-- ░░░ CERTIFICATIONS ░░░ -->
 ## 🏅 &nbsp; Certifications & Honors
 
 <p align="center">
@@ -210,7 +142,7 @@ FastAPI inference services, Postgres/Supabase, auth, Docker, observability
 
 <br/>
 
-<!-- ░░░ FOOTER CTA (hand-built) ░░░ -->
+<!-- ░░░ FOOTER CTA ░░░ -->
 <a href="mailto:vansh20072006@gmail.com">
   <img src="./assets/footer-cta.svg" width="100%" alt="Let's build something that people use — available for work" />
 </a>

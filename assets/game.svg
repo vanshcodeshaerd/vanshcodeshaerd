@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img"
+     aria-label="Dev Quest — Vansh's developer game card">
+  <defs>
+    <style>
+      @keyframes fill  { from{transform:scaleX(0)} to{transform:scaleX(1)} }
+      @keyframes rise  { from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }
+      @keyframes draw  { from{transform:scaleX(0)} to{transform:scaleX(1)} }
+      @keyframes beat  { 0%,100%{transform:scale(1)} 50%{transform:scale(1.25)} }
+      @keyframes chomp { 0%,100%{transform:rotate(0deg)} 50%{transform:rotate(34deg)} }
+      @keyframes chompB{ 0%,100%{transform:rotate(0deg)} 50%{transform:rotate(-34deg)} }
+      @keyframes ride  { 0%{transform:translateX(0)} 100%{transform:translateX(150px)} }
+      @keyframes eat1  { 0%,18%{opacity:1} 24%,100%{opacity:0.12} }
+      @keyframes eat2  { 0%,40%{opacity:1} 46%,100%{opacity:0.12} }
+      @keyframes eat3  { 0%,62%{opacity:1} 68%,100%{opacity:0.12} }
+      @keyframes eat4  { 0%,84%{opacity:1} 90%,100%{opacity:0.12} }
+      .mark {transform-origin:52px 60px; animation:draw .6s cubic-bezier(.6,0,.2,1) .2s both}
+      .xp   {transform-origin:123px 135px; animation:fill 1.4s cubic-bezier(.5,0,.1,1) .5s both}
+      .c    {opacity:1; animation:rise .5s ease-out both}
+      .heart{transform-box:fill-box; transform-origin:center; animation:beat 1.6s ease-in-out infinite}
+      .jaw  {transform-box:fill-box; transform-origin:0% 50%; animation:chomp .5s ease-in-out infinite}
+      .jawB {transform-box:fill-box; transform-origin:0% 50%; animation:chompB .5s ease-in-out infinite}
+      .pac  {animation:ride 3.4s linear infinite}
+      .dot1{animation:eat1 3.4s linear infinite}.dot2{animation:eat2 3.4s linear infinite}
+      .dot3{animation:eat3 3.4s linear infinite}.dot4{animation:eat4 3.4s linear infinite}
+      @media (prefers-reduced-motion:reduce){
+        .mark{animation:none!important;transform:scaleX(1)!important}
+        .xp{animation:none!important;transform:scaleX(1)!important}
+        .c,.heart,.jaw,.jawB,.pac{animation:none!important;opacity:1!important}
+        .dot1,.dot2,.dot3,.dot4{animation:none!important;opacity:1!important}
+      }
+    </style>
+  </defs>
+
+  <!-- card -->
+  <rect x="16" y="16" width="968" height="268" rx="22" fill="#f3eee2"/>
+  <rect x="16" y="16" width="968" height="268" rx="22" fill="none" stroke="#17140f" stroke-width="2.5"/>
+  <g stroke="#17140f" stroke-width="2" stroke-linecap="round">
+    <path d="M40 34 h16 M40 34 v16"/><path d="M960 34 h-16 M960 34 v16"/>
+    <path d="M40 266 h16 M40 266 v-16"/><path d="M960 266 h-16 M960 266 v-16"/>
+  </g>
+
+  <!-- controller icon -->
+  <g transform="translate(48,50)" stroke="#17140f" stroke-width="2.2" fill="none" stroke-linecap="round">
+    <rect x="-2" y="-9" width="34" height="20" rx="10"/>
+    <line x1="6" y1="1" x2="14" y2="1"/><line x1="10" y1="-3" x2="10" y2="5"/>
+    <circle cx="23" cy="-2" r="2.2" fill="#ff5a3c" stroke="none"/><circle cx="27" cy="3" r="2.2" fill="#ff5a3c" stroke="none"/>
+  </g>
+
+  <!-- title -->
+  <g transform="rotate(-1.4 52 60)"><rect class="mark" x="86" y="40" width="208" height="30" rx="5" fill="#ffd23f" fill-opacity="0.9"/></g>
+  <text x="92" y="62" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="0.5" fill="#17140f">DEV QUEST</text>
+
+  <!-- lives (hearts) -->
+  <g transform="translate(846,52)">
+    <text x="-14" y="5" text-anchor="end" font-family="'SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700" fill="#6b655a">LIVES</text>
+    <path d="M0 2 a6 6 0 0 1 11 -3 a6 6 0 0 1 11 3 c0 7 -11 13 -11 13 c0 0 -11 -6 -11 -13 Z" fill="#ff5a3c"/>
+    <g transform="translate(34,0)"><path d="M0 2 a6 6 0 0 1 11 -3 a6 6 0 0 1 11 3 c0 7 -11 13 -11 13 c0 0 -11 -6 -11 -13 Z" fill="#ff5a3c"/></g>
+    <g transform="translate(68,0)"><path class="heart" d="M0 2 a6 6 0 0 1 11 -3 a6 6 0 0 1 11 3 c0 7 -11 13 -11 13 c0 0 -11 -6 -11 -13 Z" fill="#ff5a3c"/></g>
+  </g>
+
+  <!-- player / class -->
+  <text x="48" y="100" font-family="'SFMono-Regular',Consolas,monospace" font-size="13.5" fill="#4a463f">PLAYER: <tspan font-weight="700" fill="#17140f">VANSH</tspan>   ·   CLASS: <tspan font-weight="700" fill="#17140f">FULL-STACK / AI MAGE</tspan></text>
+
+  <!-- XP bar -->
+  <text x="48" y="140" font-family="'SFMono-Regular',Consolas,monospace" font-size="14" font-weight="700" fill="#17140f">LVL 07</text>
+  <rect x="120" y="126" width="560" height="18" rx="9" fill="none" stroke="#17140f" stroke-width="2"/>
+  <rect class="xp" x="123" y="129" width="399" height="12" rx="6" fill="#ff5a3c"/>
+  <text x="692" y="140" font-family="'SFMono-Regular',Consolas,monospace" font-size="12.5" fill="#6b655a">72% → LVL 08</text>
+
+  <!-- achievements -->
+  <text x="48" y="178" font-family="'SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#ff5a3c">★ ACHIEVEMENTS UNLOCKED</text>
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#17140f">
+    <g class="c" style="animation-delay:.6s"><rect x="48"  y="190" width="138" height="28" rx="14" fill="none" stroke="#17140f" stroke-width="1.8"/><circle cx="66" cy="204" r="4" fill="#39d98a"/><text x="78" y="208">AI ARCHITECT</text></g>
+    <g class="c" style="animation-delay:.7s"><rect x="196" y="190" width="120" height="28" rx="14" fill="none" stroke="#17140f" stroke-width="1.8"/><circle cx="214" cy="204" r="4" fill="#39d98a"/><text x="226" y="208">FULL-STACK</text></g>
+    <g class="c" style="animation-delay:.8s"><rect x="326" y="190" width="162" height="28" rx="14" fill="none" stroke="#17140f" stroke-width="1.8"/><circle cx="344" cy="204" r="4" fill="#39d98a"/><text x="356" y="208">COMMUNITY LEAD</text></g>
+    <g class="c" style="animation-delay:.9s"><rect x="498" y="190" width="126" height="28" rx="14" fill="none" stroke="#17140f" stroke-width="1.8"/><circle cx="516" cy="204" r="4" fill="#39d98a"/><text x="528" y="208">AWS LEADER</text></g>
+    <g class="c" style="animation-delay:1.0s"><rect x="634" y="190" width="132" height="28" rx="14" fill="none" stroke="#17140f" stroke-width="1.8"/><circle cx="652" cy="204" r="4" fill="#39d98a"/><text x="664" y="208">SHIP STREAK</text></g>
+  </g>
+
+  <!-- bottom: now questing + chomper eating dots -->
+  <text x="48" y="252" font-family="'SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700" fill="#17140f">▶ NOW QUESTING: <tspan fill="#ff5a3c">shipping HealthAI</tspan></text>
+
+  <!-- dot trail + chomper -->
+  <g>
+    <circle class="dot1" cx="640" cy="247" r="4" fill="#17140f"/>
+    <circle class="dot2" cx="680" cy="247" r="4" fill="#17140f"/>
+    <circle class="dot3" cx="720" cy="247" r="4" fill="#17140f"/>
+    <circle class="dot4" cx="760" cy="247" r="4" fill="#17140f"/>
+    <circle cx="800" cy="247" r="4" fill="#17140f"/><circle cx="840" cy="247" r="4" fill="#17140f"/>
+  </g>
+  <g class="pac" transform="translate(612,247)">
+    <circle r="16" fill="#ffd23f" stroke="#17140f" stroke-width="2"/>
+    <circle cx="4" cy="-6" r="2" fill="#17140f"/>
+    <path class="jaw"  d="M0 0 L17 -2 L17 -13 A16 16 0 0 0 2 -15 Z" fill="#f3eee2"/>
+    <path class="jawB" d="M0 0 L17 2 L17 13 A16 16 0 0 1 2 15 Z" fill="#f3eee2"/>
+  </g>
+</svg>
