@@ -17,7 +17,7 @@
   <g stroke="#17140f" stroke-width="2" stroke-linecap="round"><path d="M40 34 h16 M40 34 v16"/><path d="M908 34 h-16 M908 34 v16"/><path d="M40 254 h16 M40 254 v-16"/><path d="M908 254 h-16 M908 254 v-16"/></g>
   <g transform="rotate(-1.4 70 60)"><rect class="mark" x="66" y="40" width="168" height="30" rx="5" fill="#ffd23f" fill-opacity="0.9"/></g>
   <text x="72" y="62" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="800" letter-spacing="0.5" fill="#17140f">THE GRIND</text>
-  <text x="908" y="62" text-anchor="end" font-family="'SFMono-Regular',Consolas,monospace" font-size="12" fill="#6b655a">// 1,401 contributions this year</text>
+  <text x="908" y="62" text-anchor="end" font-family="'SFMono-Regular',Consolas,monospace" font-size="12" fill="#6b655a">// 1,405 contributions this year</text>
   <text x="70" y="98" font-family="'SFMono-Regular',Consolas,monospace" font-size="10" fill="#6b655a">Dec</text>
   <text x="118" y="98" font-family="'SFMono-Regular',Consolas,monospace" font-size="10" fill="#6b655a">Jan</text>
   <text x="182" y="98" font-family="'SFMono-Regular',Consolas,monospace" font-size="10" fill="#6b655a">Feb</text>
@@ -399,7 +399,7 @@
   <rect class="cell" style="animation-delay:0.71s" x="886" y="184" width="13" height="13" rx="3" fill="#ffd59e"/>
   <rect class="cell" style="animation-delay:0.71s" x="886" y="200" width="13" height="13" rx="3" fill="#ffd59e"/>
   <rect class="cell" style="animation-delay:0.72s" x="902" y="104" width="13" height="13" rx="3" fill="#ffd59e"/>
-  <rect class="cell" style="animation-delay:0.72s" x="902" y="120" width="13" height="13" rx="3" fill="#e7e0cf"/>
+  <rect class="cell" style="animation-delay:0.72s" x="902" y="120" width="13" height="13" rx="3" fill="#ffd59e"/>
   <rect class="cell" style="animation-delay:0.72s" x="902" y="136" width="13" height="13" rx="3" fill="#e7e0cf"/>
   <rect class="cell" style="animation-delay:0.72s" x="902" y="152" width="13" height="13" rx="3" fill="#e7e0cf"/>
   <rect class="cell" style="animation-delay:0.72s" x="902" y="168" width="13" height="13" rx="3" fill="#e7e0cf"/>
