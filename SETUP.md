@@ -13,16 +13,22 @@ assets/game.svg                ← Dev Quest game panel
 assets/experience.svg          ← experience cards (gen_sections.py)
 assets/services.svg            ← services cards (gen_sections.py)
 assets/projects/*.svg          ← 6 project cards (gen_projects.py)
+data/contrib.json              ← contribution data behind "The Grind"
+scripts/fetch_contrib.py       ← fetches that data from the GitHub API
+.github/workflows/contrib.yml  ← refreshes the grid daily and on every push to main
 ```
 
 ## Editing
 - **Name / role / tagline / chips** → `assets/hero.svg` (search `<!# EDIT #>`)
 - **Skills** → edit the `CATEGORIES` list in `gen_skills.py`, then run `python3 gen_skills.py`
-- **Projects, experience, copy** → `README.md`
+- **Project cards** → edit the `PROJECTS` list in `gen_projects.py`, then run `python3 gen_projects.py`
+- **Experience / services cards** → edit the `EXP` and `SVC` lists in `gen_sections.py`, then run `python3 gen_sections.py`
+- **Intro and other copy** → `README.md`
+- **Contribution grid** → updates itself; to refresh it by hand, run the "Update Contribution Grid" workflow from the Actions tab
 - **CTA headline** → `assets/footer-cta.svg`
 
 ## Palette (keep it consistent)
 `ink #17140f` · `coral #ff5a3c` · `highlighter #ffd23f` · `paper #f3eee2` · `muted #6b655a`
 
-The hero, skills, footer, and snake are all **self-hosted** in this repo, so they always load.
+The hero, skills, footer, and contribution grid are all **self-hosted** in this repo, so they always load.
 The stats/streak/top-langs cards pull live from your GitHub activity.
